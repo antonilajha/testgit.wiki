@@ -1,4 +1,4 @@
-#Naročevanje fotografij
+# Naročevanje fotografij
 ## Kaj ponujamo?
 Pri naši spletni strani ponujamo možnost naročanja velikih različnih dimenzij. Preko spletne strani ponujamo možnost samostojne določanja velikosti in dimenzij vaše slike.
 ## Dimenzije
